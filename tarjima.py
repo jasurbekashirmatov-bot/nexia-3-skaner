@@ -1,0 +1,23 @@
+"""Xato kodlari izohlari."""
+TARJIMA = {
+    "P0100": "Havo sarfi datchigi zanjirida nosozlik",
+    "P0105": "Kollektor bosimi datchigi (MAP) zanjirida nosozlik",
+    "P0110": "Kiruvchi havo harorati datchigida nosozlik",
+    "P0115": "Sovutish suyuqligi harorati datchigida nosozlik",
+    "P0120": "Drossel holati datchigida nosozlik",
+    "P0130": "Kislorod datchigi (lyambda) nosozligi",
+    "P0171": "Aralashma kambag'al: havo ko'p yoki benzin kam",
+    "P0172": "Aralashma boy: benzin ko'p",
+    "P0300": "Bir nechta silindrda tasodifiy o't olmaslik",
+    "P0301": "1-silindr o't olmayapti",
+    "P0302": "2-silindr o't olmayapti",
+    "P0303": "3-silindr o't olmayapti",
+    "P0304": "4-silindr o't olmayapti",
+    "P0325": "Detonatsiya datchigi zanjirida nosozlik",
+    "P0335": "Tirsakli val datchigida nosozlik",
+    "P0340": "Taqsimlash vali datchigida nosozlik",
+    "P0420": "Katalizator samaradorligi past",
+    "P0500": "Tezlik datchigida nosozlik",
+    "P0505": "Salt yurish boshqaruvida nosozlik",
+    "P0562": "Bort tarmog'ida kuchlanish past",
+}
